@@ -31,4 +31,4 @@ jobs:
       - name: Run Selenium tests
         run: |
           export PYTHONPATH=$PYTHONPATH:$(pwd)
-          python test/test_auth.py --browser ${{ matrix.browser }}
+          python test/test_book.py --browser ${{ matrix.browser }}
